@@ -8,4 +8,5 @@ window.NATUR_WALA_GOOGLE_CLIENT_ID = "365690360134-fm7g1pujdnq7rthgnt7j36n3n7ntb
 
 // Optional shared file-based checkout hosted in your GitHub Codespace.
 // Use the public HTTPS forwarded port origin, without /health or /api.
+//https://stunning-eureka-459jg56pjg7c7gg5-8787.app.github.dev/health
 window.NATUR_WALA_CHECKOUT_ORIGIN = "https://stunning-eureka-459jg56pjg7c7gg5-8787.app.github.dev";
